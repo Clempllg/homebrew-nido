@@ -17,5 +17,6 @@ jobs:
         run: |
           mkdir -p "$(brew --repository)/Library/Taps/clempllg"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/clempllg/homebrew-nido"
+          brew trust --tap clempllg/nido
       - run: brew style clempllg/nido/nido
       - run: brew audit --cask --online clempllg/nido/nido
