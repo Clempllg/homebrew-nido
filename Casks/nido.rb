@@ -1,6 +1,6 @@
 cask "nido" do
   version "1.0.0"
-  sha256 "3ca3a60f345180df7310c88989b19bf165477f16d8c2653bfde88557db3c38ac" # updated by scripts/update-cask.sh on each release
+  sha256 "3ca3a60f345180df7310c88989b19bf165477f16d8c2653bfde88557db3c38ac"
 
   url "https://github.com/Clempllg/Nido/releases/download/v#{version}/Nido_#{version}_aarch64.dmg",
       verified: "github.com/Clempllg/Nido/"
